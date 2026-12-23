@@ -27,14 +27,24 @@ I'm Mohammed, a Computer engineer with **6 years of programming** currently work
 
 ## 🌱 Open source
 
+<!-- open-source:start (written by .github/workflows/open-source.yml, edits here get replaced) -->
+
 Last month
 
-| Repository | Contribution | PR |
+| Repository | Contribution | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |:--|:--|:--:|
-| [**flutter/flutter**](https://github.com/flutter/flutter) | Animated GIF, WebP and APNG now honor `targetWidth` / `targetHeight`, so frames are resized before upload | [![#194615](https://img.shields.io/github/pulls/detail/state/flutter/flutter/194615?label=%23194615&style=flat-square)](https://github.com/flutter/flutter/pull/194615) |
-| [**bdero/flutter_scene**](https://github.com/bdero/flutter_scene) | Texture-transform UVs now rotate the way the `KHR_texture_transform` spec does | [![#508](https://img.shields.io/github/pulls/detail/state/bdero/flutter_scene/508?label=%23508&style=flat-square)](https://github.com/bdero/flutter_scene/pull/508) |
-| [**flutter/flutter**](https://github.com/flutter/flutter) | `StretchEffect` moves from `setFloat` to named shader uniforms | [![#195372](https://img.shields.io/github/pulls/detail/state/flutter/flutter/195372?label=%23195372&style=flat-square)](https://github.com/flutter/flutter/pull/195372) |
-| [**flutter/packages**](https://github.com/flutter/packages) | `InkSparkle` in `material_ui` moves to named shader uniforms | [![#13445](https://img.shields.io/github/pulls/detail/state/flutter/packages/13445?label=%2313445&style=flat-square)](https://github.com/flutter/packages/pull/13445) |
+| [**flutter/flutter**](https://github.com/flutter/flutter) | Zero-initialize the FragmentShader uniform buffer | [![#198618](https://img.shields.io/github/pulls/detail/state/flutter/flutter/198618?label=%23198618&style=flat-square)](https://github.com/flutter/flutter/pull/198618) |
+| [**flutter/flutter**](https://github.com/flutter/flutter) | Handle removed and resized uniforms in shader hot reload | [![#198628](https://img.shields.io/github/pulls/detail/state/flutter/flutter/198628?label=%23198628&style=flat-square)](https://github.com/flutter/flutter/pull/198628) |
+| [**flutter/flutter**](https://github.com/flutter/flutter) | Fix slot allocation and hot reload for FragmentShader uniform arrays | [![#198445](https://img.shields.io/github/pulls/detail/state/flutter/flutter/198445?label=%23198445&style=flat-square)](https://github.com/flutter/flutter/pull/198445) |
+| [**flutter/website**](https://github.com/flutter/website) | Use named uniforms instead of setFloat on the fragment shaders page | [![#14017](https://img.shields.io/github/pulls/detail/state/flutter/website/14017?label=%2314017&style=flat-square)](https://github.com/flutter/website/pull/14017) |
+| [**flutter/packages**](https://github.com/flutter/packages) | \[cupertino\_ui\] Set ProgressiveBlur's shader uniforms by name | [![#13882](https://img.shields.io/github/pulls/detail/state/flutter/packages/13882?label=%2313882&style=flat-square)](https://github.com/flutter/packages/pull/13882) |
+| [**flutter/rfc**](https://github.com/flutter/rfc) | RFC 220.0000: Frame-time shader uniforms | [![#51](https://img.shields.io/github/pulls/detail/state/flutter/rfc/51?label=%2351&style=flat-square)](https://github.com/flutter/rfc/pull/51) |
+
+<!-- open-source:end -->
+
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Amohamedalsamrai+-user%3Amohamedalsamrai&type=pullrequests&s=created&o=desc"><img src="https://img.shields.io/badge/View%20all-0175C2?style=for-the-badge&logo=github&logoColor=white" alt="View all" /></a>
+</p>
 
 ## ⚡ Tech stack
 

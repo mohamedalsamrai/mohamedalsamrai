@@ -1,0 +1,41 @@
+name: Open source
+
+# Keeps the "Open source" list in README.md on the pull requests opened or
+# merged in the last 30 days. Commits only when the list changes.
+
+on:
+  schedule:
+    - cron: "41 */3 * * *" # every 3 hours
+  workflow_dispatch: # run it by hand from the Actions tab
+  push:
+    paths:
+      - ".github/workflows/open-source.yml"
+      - ".github/scripts/open-source.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: open-source
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Update the list
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/open-source.mjs
+
+      - name: Commit it if it changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "The list is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Update open source list" README.md
+          git push -q
