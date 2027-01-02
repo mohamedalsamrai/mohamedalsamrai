@@ -38,7 +38,6 @@ Last month
 | [**flutter/flutter**](https://github.com/flutter/flutter) | Fix slot allocation and hot reload for FragmentShader uniform arrays | [![#198445](https://img.shields.io/github/pulls/detail/state/flutter/flutter/198445?label=%23198445&style=flat-square)](https://github.com/flutter/flutter/pull/198445) |
 | [**flutter/website**](https://github.com/flutter/website) | Use named uniforms instead of setFloat on the fragment shaders page | [![#14017](https://img.shields.io/github/pulls/detail/state/flutter/website/14017?label=%2314017&style=flat-square)](https://github.com/flutter/website/pull/14017) |
 | [**flutter/packages**](https://github.com/flutter/packages) | \[cupertino\_ui\] Set ProgressiveBlur's shader uniforms by name | [![#13882](https://img.shields.io/github/pulls/detail/state/flutter/packages/13882?label=%2313882&style=flat-square)](https://github.com/flutter/packages/pull/13882) |
-| [**flutter/rfc**](https://github.com/flutter/rfc) | RFC 220.0000: Frame-time shader uniforms | [![#51](https://img.shields.io/github/pulls/detail/state/flutter/rfc/51?label=%2351&style=flat-square)](https://github.com/flutter/rfc/pull/51) |
 
 <!-- open-source:end -->
 
